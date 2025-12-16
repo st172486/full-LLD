@@ -1,0 +1,15 @@
+C:\Personal\full-LLD\ParkingLotDesign\bin\Debug\net8.0\ParkingLotDesign.exe
+C:\Personal\full-LLD\ParkingLotDesign\bin\Debug\net8.0\ParkingLotDesign.deps.json
+C:\Personal\full-LLD\ParkingLotDesign\bin\Debug\net8.0\ParkingLotDesign.runtimeconfig.json
+C:\Personal\full-LLD\ParkingLotDesign\bin\Debug\net8.0\ParkingLotDesign.dll
+C:\Personal\full-LLD\ParkingLotDesign\bin\Debug\net8.0\ParkingLotDesign.pdb
+C:\Personal\full-LLD\ParkingLotDesign\obj\Debug\net8.0\ParkingLotDesign.GeneratedMSBuildEditorConfig.editorconfig
+C:\Personal\full-LLD\ParkingLotDesign\obj\Debug\net8.0\ParkingLotDesign.AssemblyInfoInputs.cache
+C:\Personal\full-LLD\ParkingLotDesign\obj\Debug\net8.0\ParkingLotDesign.AssemblyInfo.cs
+C:\Personal\full-LLD\ParkingLotDesign\obj\Debug\net8.0\ParkingLotDesign.csproj.CoreCompileInputs.cache
+C:\Personal\full-LLD\ParkingLotDesign\obj\Debug\net8.0\ParkingLotDesign.sourcelink.json
+C:\Personal\full-LLD\ParkingLotDesign\obj\Debug\net8.0\ParkingLotDesign.dll
+C:\Personal\full-LLD\ParkingLotDesign\obj\Debug\net8.0\refint\ParkingLotDesign.dll
+C:\Personal\full-LLD\ParkingLotDesign\obj\Debug\net8.0\ParkingLotDesign.pdb
+C:\Personal\full-LLD\ParkingLotDesign\obj\Debug\net8.0\ParkingLotDesign.genruntimeconfig.cache
+C:\Personal\full-LLD\ParkingLotDesign\obj\Debug\net8.0\ref\ParkingLotDesign.dll
