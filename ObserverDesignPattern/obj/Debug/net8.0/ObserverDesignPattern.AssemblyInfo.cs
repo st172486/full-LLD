@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ObserverDesignPattern")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+07fff996d3fda8cbaed50b8b69265d8439925a3c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+213c2f69786817608b2df71a6801e1d7c7efdaf8")]
 [assembly: System.Reflection.AssemblyProductAttribute("ObserverDesignPattern")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ObserverDesignPattern")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

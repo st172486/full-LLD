@@ -8,6 +8,8 @@ public class ParkingFloor
     // SpotId -> ParkingSpot
     private readonly Dictionary<string, ParkingSpot> _spots =
         new Dictionary<string, ParkingSpot>();
+    
+    public Dictionary<string, ParkingSpot> Spots => _spots;
 
     public ParkingFloor(string id)
     {
@@ -19,7 +21,7 @@ public class ParkingFloor
         _spots[spot.Id] = spot;
     }
 
-    public ParkingSpot FindAvailableSpot(VehicleType vehicleType)
+    public ParkingSpot? FindAvailableSpot(VehicleType vehicleType)
     {
         foreach (var spot in _spots.Values)
         {
@@ -29,5 +31,16 @@ public class ParkingFloor
             }
         }
         return null;
+    }
+
+    public void PrintStatus()
+    {
+        Console.WriteLine($"Floor: {Id}");
+        
+        foreach (var spot in _spots.Values)
+        {
+            string status = spot.IsOccupied() ? "Occupied" : "Free";
+            Console.WriteLine($" Spot {spot.Id} [{spot.AllowedType}] - {status}");
+        }
     }
 }

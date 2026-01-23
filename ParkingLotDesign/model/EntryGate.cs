@@ -1,5 +1,6 @@
-using Microsoft.VisualBasic;
 using ParkingLotDesign.enums;
+using ParkingLotDesign.service;
+
 namespace ParkingLotDesign.model;
 
 public class EntryGate : Gate
@@ -13,8 +14,9 @@ public class EntryGate : Gate
         return GateType.ENTRY;
     }
     
-    public Ticket ParkVehicle(Vehicle vehicle, DateAndTime entryTime)
+    public Ticket? ParkVehicle(Vehicle vehicle, DateTime entryTime)
     {
-        
+        var parkingLot = ParkingLot.Instance;
+        return parkingLot.ParkVehicle(vehicle, entryTime);
     }
 }
