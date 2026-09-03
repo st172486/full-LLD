@@ -1,0 +1,5 @@
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/BookMyShow/obj/Debug/net10.0/BookMyShow.GeneratedMSBuildEditorConfig.editorconfig
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/BookMyShow/obj/Debug/net10.0/BookMyShow.AssemblyInfoInputs.cache
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/BookMyShow/obj/Debug/net10.0/BookMyShow.AssemblyInfo.cs
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/BookMyShow/obj/Debug/net10.0/BookMyShow.csproj.CoreCompileInputs.cache
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/BookMyShow/obj/Debug/net10.0/BookMyShow.sourcelink.json

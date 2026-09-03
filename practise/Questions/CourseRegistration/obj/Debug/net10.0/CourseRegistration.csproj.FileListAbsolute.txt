@@ -1,0 +1,15 @@
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/CourseRegistration/bin/Debug/net10.0/CourseRegistration
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/CourseRegistration/bin/Debug/net10.0/CourseRegistration.deps.json
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/CourseRegistration/bin/Debug/net10.0/CourseRegistration.runtimeconfig.json
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/CourseRegistration/bin/Debug/net10.0/CourseRegistration.dll
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/CourseRegistration/bin/Debug/net10.0/CourseRegistration.pdb
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/CourseRegistration/obj/Debug/net10.0/CourseRegistration.GeneratedMSBuildEditorConfig.editorconfig
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/CourseRegistration/obj/Debug/net10.0/CourseRegistration.AssemblyInfoInputs.cache
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/CourseRegistration/obj/Debug/net10.0/CourseRegistration.AssemblyInfo.cs
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/CourseRegistration/obj/Debug/net10.0/CourseRegistration.csproj.CoreCompileInputs.cache
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/CourseRegistration/obj/Debug/net10.0/CourseRegistration.sourcelink.json
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/CourseRegistration/obj/Debug/net10.0/CourseRegistration.dll
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/CourseRegistration/obj/Debug/net10.0/refint/CourseRegistration.dll
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/CourseRegistration/obj/Debug/net10.0/CourseRegistration.pdb
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/CourseRegistration/obj/Debug/net10.0/CourseRegistration.genruntimeconfig.cache
+/Users/surajtripathi/Personal/full-LLD/practise/Questions/CourseRegistration/obj/Debug/net10.0/ref/CourseRegistration.dll
